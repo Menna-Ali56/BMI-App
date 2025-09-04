@@ -1,7 +1,5 @@
 import 'dart:math';
-
 import 'package:bmi/data/model/bmi_calculate.dart';
-
 import 'package:bmi/widgets/app_bar_bmi.dart';
 import 'package:bmi/widgets/matrial_button_widget.dart';
 import 'package:flutter/material.dart';
